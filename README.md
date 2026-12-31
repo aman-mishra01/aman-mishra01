@@ -4,7 +4,7 @@
 - 🎓 Final-year **MCA**, PES University · **BCA** (2025), K.R. Mangalam University
 - 🔭 Currently working on **CensorAI**, an offline image and video content-moderation app (my MCA capstone)
 - 🌱 Currently learning **data engineering** (data pipelines, cloud, CI/CD) and **Japanese** (studying for JLPT N5)
-- 👀 Open to **internships and full-time roles** in software and data engineering (India, Japan or remote)
+- 👀 Looking for a **data engineering or ML internship** from **January 2027** (remote or Bengaluru), and open to full-time roles after I graduate in July 2027 (India, Japan or remote)
 - 📜 **IBM Big Data Engineer** certification
 - 📫 Reach me at **aman.mishra.exe@gmail.com** · portfolio: [unit13.in](https://unit13.in)
 
@@ -14,6 +14,7 @@
 |---|---|---|
 | [**CensorAI**](https://github.com/aman-mishra01/CensorAI) | Offline app that scans images and videos for unsafe content and blurs the flagged regions. Also has USB auto-scan, folder monitoring and a background service. 94.9% accuracy and 0.990 AUC on 10,000 test images. | TensorFlow (MobileNetV2), YOLOv8, OpenCV, PySide6 |
 | [**unit13-portfolio**](https://github.com/aman-mishra01/unit13-portfolio) | My portfolio website, with a FastAPI backend that serves ML models (water-disease and iris classification) and a weather API. Deployed on AWS EC2. | FastAPI, scikit-learn, HTML/CSS/JavaScript |
+| [**filesure-company-search**](https://github.com/aman-mishra01/filesure-company-search) · [live](https://aman-mishra01.github.io/filesure-company-search/) | Search page over 600 sample Indian companies that still finds the right company when the name is misspelt, the company was renamed, or only part of the CIN is known. | JavaScript, HTML/CSS |
 | [**weather-forecasting-python**](https://github.com/aman-mishra01/weather-forecasting-python) | Desktop weather app that shows live data from the OpenWeatherMap API | Python, PyQt5 |
 
 <h3 align="left">📄 Research</h3>
@@ -24,6 +25,8 @@
 <p align="left">
 <a href="https://linkedin.com/in/aman-mishra13/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/aman-mishra13/" height="30" width="40" /></a>
 </p>
+
+[LinkedIn](https://www.linkedin.com/in/aman-mishra13/) · [Portfolio: unit13.in](https://unit13.in) · [X](https://x.com/eva975253232971)
 
 <h3 align="left">Languages and Tools:</h3>
 
